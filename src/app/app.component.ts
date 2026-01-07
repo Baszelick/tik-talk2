@@ -1,23 +1,14 @@
-import {Component, inject} from '@angular/core';
-import {ProfileCardComponent} from './common-ui/profile-card/profile-card.component';
-import {ProfileService} from './data/services/profile.service';
-import {Profile} from './data/interfaces/profile.interface';
+import {Component} from '@angular/core';
+import {RouterOutlet} from '@angular/router';
 
 @Component({
   selector: 'app-root',
-  imports: [ProfileCardComponent],
+  imports: [RouterOutlet],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
 export class AppComponent {
-  title = 'tik-talk2';
 
-  profileService = inject(ProfileService);
-  profiles: Profile[] = []
 
-  constructor() {
-    this.profileService.getTestAccounts().subscribe(accounts => {
-      this.profiles = accounts
-    })
-  }
+
 }
