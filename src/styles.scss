@@ -1,4 +1,6 @@
 @use 'fonts';
+@use 'margins';
+
 :root{
   --dark-color: #000000;
   --light-color: #ffffff;
@@ -21,6 +23,7 @@ body{
   background: var(--dark-color);
   color: var(--light-color);
   background-image: url(/assets/imgs/background.jpg);
+  background-size: cover;
 }
 
 .skill-tag{
@@ -35,13 +38,16 @@ body{
 }
 
 .btn {
-  border: none;
+  width: 100%;
+  border: 1px solid var(--dark-color);
+  border-radius: 4px ;
   background-color: var(--primary-color);
   color: var(--dark-color);
   padding: 10px 20px;
   font-weight: 700;
   font-size: 14px;
   line-height: 24px;
+  cursor: pointer;
 }
 
 .h1{
@@ -62,12 +68,14 @@ body{
 }
 
 .tt-control-label {
+  display: block;
   font-size: 12px;
   font-weight: 700;
   line-height: 16px;
 }
 
 .tt-input {
+  width: 100%;
   display: block;
   border: var(--border-light-color);
   border-radius: 4px;
@@ -77,4 +85,5 @@ body{
   font-size: 14px;
   line-height: 21px;
   font-family: 'JetBrains Mono', sans-serif;
+  color: var(--light-color);
 }

@@ -16,6 +16,10 @@ export class ProfileService {
     return this.http.get<Profile[]>(API_ENDPOINTS.TEST)
   }
 
+  getMe() {
+    return this.http.get<Profile>(API_ENDPOINTS.ME)
+  }
+
 
 
 
